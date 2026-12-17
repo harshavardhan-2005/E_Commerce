@@ -12,8 +12,15 @@
     <form id="registerForm">
       <input type="text" id="name" placeholder="Full Name" required>
       <input type="email" id="email" placeholder="Email" required>
+     <div class="password-wrap">
       <input type="password" id="password" placeholder="Password" required>
-      <input type="password" id="confirmPassword" placeholder="Confirm Password" required>
+      <span class="eye" onclick="togglePassword('password', this)">👁</span>
+  </div>
+
+  <div class="password-wrap">
+    <input type="password" id="confirmPassword" placeholder="Confirm Password" required>
+    <span class="eye" onclick="togglePassword('confirmPassword', this)">👁</span>
+  </div>
       <button type="submit">Register</button>
       <p id="message"></p>
       <p style="text-align:center;">Already have an account? <a href="login.html">Login</a></p>

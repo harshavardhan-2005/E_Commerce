@@ -41,3 +41,16 @@ button {
 button:hover { background: #1d4ed8; }
 
 #message { text-align: center; margin-bottom: 0; }
+.password-wrap { position: relative; }
+.password-wrap input { padding-right: 40px; }
+
+.eye {
+  position: absolute;
+  right: 12px;
+  top: 10px;
+  cursor: pointer;
+  user-select: none;
+}
+
+input::-ms-reveal,
+input::-ms-clear { display: none; }
