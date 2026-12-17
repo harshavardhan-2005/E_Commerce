@@ -22,3 +22,14 @@ document.getElementById("registerForm").addEventListener("submit", function (e) 
   message.style.color = "green";
   message.textContent = "Registration successful (demo) for " + name;
 });
+
+function togglePassword(id, icon) {
+  const input = document.getElementById(id);
+  if (input.type === "password") {
+    input.type = "text";
+    icon.textContent = "🙈";
+  } else {
+    input.type = "password";
+    icon.textContent = "👁";
+  }
+}
